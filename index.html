@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Добро пожаловать в гостевую сеть Wi-Fi Интерроса.">
+  <title>Добро пожаловать — Интеррос</title>
+  <link rel="icon" href="assets/images/welcome/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="css/welcome.css">
+  <script src="js/welcome.js" defer></script>
+</head>
+<body class="welcome-page">
+  <main class="welcome" aria-labelledby="welcome-title">
+    <img class="welcome__background-mark welcome__background-mark--desktop" src="assets/images/welcome/background-mark.svg" width="870" height="677" alt="" aria-hidden="true">
+
+    <div class="welcome__content">
+      <section class="welcome__hero" aria-label="Приветствие">
+        <img class="welcome__background-mark welcome__background-mark--mobile" src="assets/images/welcome/background-mark-mobile.svg" width="438" height="348" alt="" aria-hidden="true">
+
+        <div class="welcome__logo">
+          <picture>
+            <source media="(max-width: 640px)" srcset="assets/images/welcome/logo-mobile.svg">
+            <img src="assets/images/welcome/logo.svg" width="376" height="62" alt="Интеррос">
+          </picture>
+        </div>
+
+        <div class="welcome__message">
+          <div class="welcome__connection">
+            <picture>
+              <source media="(max-width: 640px)" srcset="assets/images/welcome/wifi-mobile.svg">
+              <img src="assets/images/welcome/wifi.svg" width="60" height="60" alt="" aria-hidden="true">
+            </picture>
+            <p>Вы подключены к интернету</p>
+          </div>
+
+          <h1 class="welcome__title" id="welcome-title">Добро пожаловать<br>в гостевую сеть Wi-Fi</h1>
+        </div>
+
+        <a class="welcome__scroll-cue" href="#welcome-about" aria-label="Свайпните вниз, чтобы узнать об Интерросе">
+          <span class="welcome__pulse" aria-hidden="true"></span>
+          <span class="welcome__pulse" aria-hidden="true"></span>
+        </a>
+      </section>
+
+      <section class="welcome__details" id="welcome-about" aria-label="Об Интерросе">
+        <p class="welcome__description">Интеррос — одна из крупнейших российских инвестиционных компаний. Портфель Интерроса включает активы в сфере металлургии и горнодобывающей промышленности, финтеха, девелопмента, туризма, информационных технологий и образования, венчурные инвестиции.</p>
+
+        <a class="welcome__website" href="https://interros.ru/" target="_blank" rel="noopener noreferrer">
+          <img src="assets/images/welcome/globe.svg" width="23" height="23" alt="" aria-hidden="true">
+          <span>interros.ru</span>
+        </a>
+
+        <nav class="welcome__socials" aria-label="Социальные сети Интерроса">
+          <a href="https://t.me/interros_official" target="_blank" rel="noopener noreferrer" aria-label="Интеррос в Telegram">
+            <img src="assets/images/welcome/telegram.svg" width="40" height="40" alt="">
+          </a>
+          <a href="https://vk.com/interros_rus" target="_blank" rel="noopener noreferrer" aria-label="Интеррос ВКонтакте">
+            <img src="assets/images/welcome/vk.svg" width="40" height="40" alt="">
+          </a>
+          <img src="assets/images/welcome/social.svg" width="40" height="40" alt="" aria-hidden="true">
+        </nav>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
